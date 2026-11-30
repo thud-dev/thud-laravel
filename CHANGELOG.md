@@ -2,6 +2,11 @@
 
 All notable changes to `thud/laravel` are documented here. This project follows [Semantic Versioning](https://semver.org).
 
+## v0.4.1 - 2026-11-30
+
+- The default endpoint is now `https://ingest.usethud.dev/v1`. Apps that set `THUD_ENDPOINT` themselves are unaffected.
+- README says a job is learned after 5 successful runs, and links to usethud.dev.
+
 ## v0.4.0 - 2026-11-28
 
 - Each run records the tables it wrote to, with how many inserts, updates and deletes (`breakdown.tables`, at most 50 tables). Table names only, never values. The dashboard uses them to say what a normal run writes.

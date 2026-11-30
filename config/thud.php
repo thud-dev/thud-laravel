@@ -11,7 +11,7 @@ return [
 
     'token' => env('THUD_TOKEN'),
 
-    'endpoint' => env('THUD_ENDPOINT', 'https://ingest.thud.dev/v1'),
+    'endpoint' => env('THUD_ENDPOINT', 'https://ingest.usethud.dev/v1'),
 
     'environment' => env('THUD_ENV', env('APP_ENV')),
 

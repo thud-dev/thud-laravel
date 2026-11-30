@@ -4,7 +4,7 @@
 
 Thud catches Laravel queued jobs, scheduled tasks and webhooks that report success but didn't do their work: the digest job that "succeeded" and sent 0 mails, the payment that went through at Stripe but never reached your database, the nightly export that quietly stopped running.
 
-This package runs inside your app and sends a small, anonymous fingerprint of each run to [Thud](https://thud.dev), which learns what normal looks like and alerts you when a run succeeds but does nothing. Full documentation: [thud.dev/docs](https://thud.dev/docs).
+This package runs inside your app and sends a small, anonymous fingerprint of each run to [Thud](https://usethud.dev), which learns what normal looks like and alerts you when a run succeeds but does nothing. Full documentation: [usethud.dev/docs](https://usethud.dev/docs).
 
 - [Requirements](#requirements)
 - [Installation](#installation)
@@ -208,7 +208,7 @@ Expectations and reconciliation run inside your app, against your own database, 
 | --- | --- | --- | --- |
 | `enabled` | `THUD_ENABLED` | `true` | `false` registers nothing at all |
 | `token` | `THUD_TOKEN` | | Your app token |
-| `endpoint` | `THUD_ENDPOINT` | `https://ingest.thud.dev/v1` | |
+| `endpoint` | `THUD_ENDPOINT` | `https://ingest.usethud.dev/v1` | |
 | `environment` | `THUD_ENV` | `APP_ENV` | Shown in the dashboard |
 | `record.jobs` / `.scheduled` / `.webhooks` | | `true` | Turn recording off by type |
 | `ignore_tables` | | queue and framework tables | Writes to these never count |
